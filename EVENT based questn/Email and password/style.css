@@ -1,0 +1,31 @@
+
+ *{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+  
+ }
+
+ #firstbox{
+    height:100vh;
+    width: 100vw;
+      display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(33, 61, 66);
+ }
+ #input{
+    margin-left:12px ;
+    padding: 5px;
+    margin:5px;
+ }
+ #btn{
+    padding: 5px;
+    margin: 5px;
+    width: 15%;
+    text-align: center;
+    align-content: center;
+
+ }
+ 

@@ -1,0 +1,5 @@
+{
+    "editor.suggest.selectionMode": "whenQuickSuggestion",
+    "editor.acceptSuggestionOnEnter": "on",
+    "editor.acceptSuggestionOnCommitCharacter": false
+}

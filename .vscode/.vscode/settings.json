@@ -1,0 +1,8 @@
+{
+    "liveServer.settings.CustomBrowser": "chrome",
+    "liveServer.settings.donotShowInfoMsg": false,
+    "liveServer.settings.fullReload": false,
+    "liveServer.settings.NoBrowser": true,
+    "liveServer.settings.cors": true,
+    "liveServer.settings.showOnStatusbar": false
+}

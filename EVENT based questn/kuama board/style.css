@@ -1,0 +1,29 @@
+#navbar{
+    display: flex;
+    flex-direction:row ;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+/* <div id="main">
+<div class="box"  id="firstbox"></div>1
+<div class="box"  id="secbox">2</div>
+<div class="box"  id="third">3</div>
+</div>box */
+
+#main{
+    height:90% ;
+    border: 2px solid purple;
+display: flex;
+flex-direction:row;
+justify-content: center;
+align-items: center;
+gap: 30px;
+}
+.box{
+    border: 1px solid blue ;
+    height: 80%;
+    width: 30%;
+
+}

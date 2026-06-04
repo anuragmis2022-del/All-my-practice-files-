@@ -1,0 +1,36 @@
+/* 
+    <div id="firstbox" style="border: 3px solid red ;">
+
+<div id="secbox" >
+
+    <div id="display" style="border: 3px solid blue ;"></div>
+
+    <div><button></button> */
+
+    #firstbox{
+        height: 100vh;
+        width:100vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: bisque;
+    }
+    #display{
+        height:7%;
+        width:40%;
+        margin-bottom: 10px;
+   
+       
+    }
+    #secbox{
+       border-radius:9px;
+        background-color:gray;
+        height: 50%;
+        width:50%;
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+       align-items:center;
+       
+    }

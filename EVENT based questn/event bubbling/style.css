@@ -1,0 +1,19 @@
+
+#outer {
+
+    background-color: red;
+    height: 60vh;
+    width: 60vw;
+}
+#middle {
+     background-color: yellow;
+    height: 30vh;
+    width: 30vw;
+
+}
+#inner{
+
+     background-color: blue;
+    height: 10vh;
+    width: 10vw;
+}

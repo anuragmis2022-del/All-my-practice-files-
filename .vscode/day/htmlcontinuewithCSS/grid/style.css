@@ -1,0 +1,58 @@
+*{
+    margin: 0px;
+}
+.parent{
+   
+    height:10vh;
+    width:10vw;
+    display: flex;
+    width: fit-content;
+    margin: 150px;
+
+
+}
+.child{
+    height: 100px;
+    width: 100px;
+    border: 1px solid red;
+   
+    
+
+    
+}
+.static-child{
+    /* position: static; */
+    /* top:50px; */
+}
+
+#absolute-child{
+    position: absolute;
+    right: 50px;
+}
+
+#absolute-child{
+    position: absolute;
+    right: 50px;
+}
+
+#fixed-special{
+    position: fixed;
+    top:0px;
+    right:0px;
+
+}
+
+#example{
+    background-color: lightcoral;
+    position: fixed;
+    width: 100vw;
+    top:0px;
+    height: 100px;
+   
+}
+
+#sticky{
+    position: sticky;
+    top:100px;
+    left:100px;
+}

@@ -1,0 +1,57 @@
+
+*{
+    margin:4px;
+    padding: 0px;
+}
+#parent{
+
+ border: 2px solid red;
+ height: 100vh;
+ width: 100vw;
+ display: grid;
+ grid-template-rows: 1fr 1fr;
+ grid-template-columns: repeat(7,1fr);
+gap: 3vh;
+
+}
+
+.child{
+    
+  
+}
+#one{
+    background-color: brown;
+    grid-column-start: 1;
+   grid-column-end: 5;
+}
+#two{
+    background-color: chocolate;
+    grid-column-start:1;
+    grid-column-end:3;
+   
+}
+#three{
+    background-color: aqua;
+     grid-column-start: 3;
+     grid-column-end: 5;
+}
+#four 
+{
+    background-color: cadetblue;
+    grid-column-start: 5;
+     grid-column-end: 7;
+     grid-row-start: 1;
+     grid-row-end:3;
+
+}
+#five{
+background-color:cornflowerblue;
+    grid-column-start: 7;
+    grid-row-start:1
+
+}
+#six{
+
+background-color: crimson;
+
+}

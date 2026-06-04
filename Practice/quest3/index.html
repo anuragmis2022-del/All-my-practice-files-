@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+       #container{
+          display:grid;
+          grid-template-column:repeat(4,1fr);
+          grid-template-row:repeat(4,1fr);
+          height: 60vh;
+          width: 100vw;
+}   
+.A{
+    background-color: green;
+    grid-column-start:1 ;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+.B{
+    background-color: rgb(101, 194, 101);
+    grid-column-start:2 ;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+.C{
+    background-color: rgb(27, 92, 27);
+    grid-column-start:3;
+    grid-column-end: 4;
+    grid-row-start: 3;
+    grid-row-end: 4;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+</head>
+<body>
+    <main id="container">
+    <div class="A">Banner A </div>
+     <div class="B">Banner B</div>
+      <div class="C">Banner C</div>
+      </main>
+</body>
+</html>

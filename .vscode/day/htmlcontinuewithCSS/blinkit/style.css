@@ -1,0 +1,28 @@
+
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+
+#navbar{
+    border-bottom: 1px solid red;
+    display: flex;
+    justify-content:space-around;
+align-items: center;
+}
+
+img{
+    height: 70px;
+    
+}
+
+#input-text{
+   border: 1px solid red;
+    height: 50px;
+    width: 1025px;
+    line-height: 14px;
+    font-weight: 400;
+    font-size: 15px;
+    border-radius: 50px;
+}
